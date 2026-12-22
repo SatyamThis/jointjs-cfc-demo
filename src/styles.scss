@@ -1,1 +1,19 @@
-/* You can add global styles to this file, and also import other style files */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+html, body { width: 100%; min-height: 100%; margin: 0; }
+body { font-family: Inter, "Segoe UI", Arial, sans-serif; background: #f4f6f9; }
+* { box-sizing: border-box; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+button:focus-visible { outline: 2px solid #3478d4; outline-offset: 2px; }
+.joint-paper { overflow: hidden; touch-action: none; }
+.joint-element { cursor: move; }
+.joint-port-body { cursor: crosshair; }
+.joint-port:hover [joint-selector="circle"] { stroke-width: 3; }
+.joint-port .available-magnet { fill: #3478d433; stroke: #3478d4; stroke-width: 1.5; }
+.joint-link [joint-selector="line"] { pointer-events: none; }
+.joint-link [joint-selector="wrapper"] { cursor: pointer; }
+.joint-link.selected-link [joint-selector="line"] { stroke: #2c72c7; stroke-width: 3.5; }
+.joint-link.selected-link [joint-selector="wrapper"] { stroke: #2c72c725; }
+.joint-link .labels { cursor: pointer; }
+.joint-tool { pointer-events: auto; }

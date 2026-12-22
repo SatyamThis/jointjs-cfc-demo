@@ -1,0 +1,168 @@
+<div class="studio-shell">
+  <header class="studio-topbar">
+    <div class="brand-area">
+      <div class="brand-logo"><span class="brand-logo-line"></span><span class="brand-logo-line"></span><span class="brand-logo-line"></span></div>
+      <div class="brand-copy">
+        <div class="brand-name">NEX<span> / </span>CFC Studio</div>
+        <div class="brand-caption">FUNCTION CHART DESIGNER</div>
+      </div>
+      <div class="project-divider"></div>
+      <div class="project-meta">
+        <span class="project-label">PROJECT</span>
+        <strong>Demo_Process_01</strong>
+      </div>
+    </div>
+
+    <div class="topbar-center">
+      <span class="mode-indicator"><i></i> Design mode</span>
+      <span class="save-indicator">● Local demo</span>
+    </div>
+
+    <div class="topbar-actions">
+      <button class="btn btn-sm btn-outline-light" (click)="loadDiagram()"><span class="button-symbol">↥</span> Open</button>
+      <button class="btn btn-sm btn-primary save-button" (click)="saveDiagram()"><span class="button-symbol">↓</span> Save diagram</button>
+      <div class="avatar">DE</div>
+    </div>
+  </header>
+
+  <main class="studio-main">
+    <aside class="left-panel">
+      <div class="panel-title-row">
+        <div><div class="eyebrow">LIBRARY</div><h2>Function blocks</h2></div>
+        <span class="library-count">{{ blockDefinitions.length | number:'2.0' }}</span>
+      </div>
+
+      <div class="search-wrap">
+        <span class="search-icon">⌕</span>
+        <input class="form-control form-control-sm" [(ngModel)]="searchTerm" placeholder="Search blocks..." aria-label="Search function blocks">
+        <kbd>/</kbd>
+      </div>
+
+      <div class="category-list">
+        <button *ngFor="let category of categories" class="category-button"
+                [class.active]="activeCategory === category" (click)="activeCategory = category">
+          <span class="category-dot" [attr.data-category]="category"></span>
+          {{ category }}
+          <span class="category-chevron" *ngIf="activeCategory === category">›</span>
+        </button>
+      </div>
+
+      <div class="block-list-heading">
+        <span>AVAILABLE BLOCKS</span><span>{{ visibleBlocks.length }}</span>
+      </div>
+      <div class="block-library">
+        <button class="library-block" *ngFor="let block of visibleBlocks; trackBy: trackByType" (click)="addBlock(block.type)">
+          <span class="library-block-icon" [style.background]="block.color" [style.color]="block.accent">{{ block.type }}</span>
+          <span class="library-block-copy"><strong>{{ block.title }}</strong><small>{{ block.category }}</small></span>
+          <span class="library-add">+</span>
+        </button>
+        <div class="no-results" *ngIf="visibleBlocks.length === 0">No matching blocks found.</div>
+      </div>
+
+      <div class="library-footer">
+        <div class="help-icon">?</div>
+        <div><strong>Block library</strong><p>Select a block to place it on the canvas.</p></div>
+      </div>
+    </aside>
+
+    <section class="center-panel">
+      <div class="canvas-toolbar">
+        <div class="canvas-heading">
+          <div class="breadcrumb">WORKSPACE <span>/</span> <strong>Control Logic</strong></div>
+          <div class="canvas-title-row"><h1>Control Logic</h1><span class="draft-tag">DRAFT</span></div>
+          <p>Function chart · Main control sequence</p>
+        </div>
+        <div class="canvas-tools">
+          <div class="tool-group">
+            <button class="tool-btn" title="Undo" [disabled]="!canUndo" (click)="undo()">↶</button>
+            <button class="tool-btn" title="Redo" [disabled]="!canRedo" (click)="redo()">↷</button>
+          </div>
+          <div class="tool-group zoom-tools">
+            <button class="tool-btn" title="Zoom out" (click)="zoomOut()">−</button>
+            <button class="zoom-label" (click)="resetZoom()">{{ zoom }}%</button>
+            <button class="tool-btn" title="Zoom in" (click)="zoomIn()">+</button>
+          </div>
+          <button class="tool-btn fit-btn" title="Reset zoom" (click)="resetZoom()">⤢</button>
+        </div>
+      </div>
+
+      <div class="canvas-container">
+        <div class="canvas-corner-label"><span class="live-dot"></span> EDITOR CANVAS</div>
+        <div #paperHost class="paper-host"></div>
+        <div class="canvas-legend">
+          <span><i class="legend-port input"></i> Input</span>
+          <span><i class="legend-port output"></i> Output</span>
+          <span><i class="legend-wire"></i> Signal link</span>
+        </div>
+        <div class="canvas-coordinates">GRID: 10 × 10 px</div>
+      </div>
+
+      <footer class="canvas-statusbar">
+        <div class="status-left">
+          <span class="status-ready"><i></i> Ready</span>
+          <span class="status-separator"></span>
+          <span>{{ blockCount }} blocks</span>
+          <span>{{ linkCount }} connections</span>
+        </div>
+        <div class="status-right"><span class="status-message">{{ statusMessage }}</span><span class="status-version">MVP PREVIEW</span></div>
+      </footer>
+    </section>
+
+    <aside class="right-panel">
+      <div class="inspector-header">
+        <div><div class="eyebrow">INSPECTOR</div><h2>Properties</h2></div>
+        <button class="more-button" title="More options">···</button>
+      </div>
+
+      <ng-container *ngIf="selectedElement; else inspectorEmpty">
+        <div class="inspector-selected">
+          <div class="selected-icon">{{ selectedType }}</div>
+          <div class="selected-copy"><strong>{{ selectedName }}</strong><small>Function block · {{ selectedType }}</small></div>
+          <span class="selected-check">✓</span>
+        </div>
+
+        <section class="inspector-section">
+          <div class="section-heading"><span>GENERAL</span><span class="section-collapse">−</span></div>
+          <label class="form-label" for="blockName">Block identifier</label>
+          <input id="blockName" class="form-control form-control-sm inspector-input" [ngModel]="selectedName" (ngModelChange)="updateSelectedName($event)">
+          <label class="form-label">Function type</label>
+          <div class="static-field">{{ selectedType }} <span class="field-lock">LOCKED</span></div>
+          <label class="form-label">Element ID</label>
+          <div class="static-field mono-field">{{ selectedElement.id }}</div>
+        </section>
+
+        <section class="inspector-section">
+          <div class="section-heading"><span>DATA CONFIGURATION</span><span class="section-collapse">−</span></div>
+          <label class="form-label" for="dataType">Signal data type</label>
+          <select id="dataType" class="form-select form-select-sm inspector-input" [ngModel]="selectedDataType" (ngModelChange)="updateSelectedDataType($event)">
+            <option>REAL</option><option>BOOL</option><option>INT</option><option>DINT</option><option>STRING</option>
+          </select>
+          <div class="parameter-summary">
+            <div class="parameter-summary-row"><span><i class="port-dot input-dot"></i> Input parameters</span><strong>{{ selectedInputs.length }}</strong></div>
+            <div class="parameter-summary-row"><span><i class="port-dot output-dot"></i> Output parameters</span><strong>{{ selectedOutputs.length }}</strong></div>
+          </div>
+          <div class="port-chip-list">
+            <span class="port-chip input-chip" *ngFor="let port of selectedInputs">{{ port }}</span>
+            <span class="port-chip output-chip" *ngFor="let port of selectedOutputs">{{ port }}</span>
+          </div>
+        </section>
+
+        <section class="inspector-section">
+          <div class="section-heading"><span>NOTES</span><span class="section-collapse">−</span></div>
+          <div class="placeholder-note">Block configuration is represented as editable demo metadata. CFC execution is not implemented.</div>
+        </section>
+      </ng-container>
+
+      <ng-template #inspectorEmpty>
+        <div class="inspector-empty">
+          <div class="empty-illustration"><span>◇</span><i></i></div>
+          <strong>Nothing selected</strong>
+          <p>Choose a function block on the canvas to inspect its properties and configuration.</p>
+          <div class="empty-tip"><span>TIP</span> You can move blocks by dragging them on the canvas.</div>
+        </div>
+      </ng-template>
+
+      <div class="inspector-footer"><span class="footer-shield">◈</span><span>Prototype environment</span><span class="footer-dot"></span></div>
+    </aside>
+  </main>
+</div>

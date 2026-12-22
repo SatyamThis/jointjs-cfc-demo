@@ -1,0 +1,1281 @@
+{
+  "version": 1,
+  "id": "653f1653-72a2-458b-8fec-c5ad4a8d6e04",
+  "name": "Analog Value",
+  "updatedAt": "2026-12-21T17:12:56.874Z",
+  "graph": {
+    "cells": [
+      {
+        "type": "standard.Link",
+        "attrs": {
+          "line": {
+            "stroke": "#718096",
+            "strokeWidth": 2.2,
+            "targetMarker": {
+              "d": "M 9 -4 0 0 9 4 z"
+            }
+          },
+          "wrapper": {
+            "strokeWidth": 16
+          }
+        },
+        "source": {
+          "id": "ramp_5",
+          "magnet": "hitArea",
+          "port": "out_0"
+        },
+        "target": {
+          "id": "add_1",
+          "magnet": "hitArea",
+          "port": "in_0"
+        },
+        "z": -1,
+        "router": {
+          "name": "manhattan",
+          "args": {
+            "padding": 20
+          }
+        },
+        "connector": {
+          "name": "rounded",
+          "args": {
+            "radius": 7
+          }
+        },
+        "id": "7e748922-0498-4391-9fed-d63454a340b1"
+      },
+      {
+        "type": "standard.Link",
+        "attrs": {
+          "line": {
+            "stroke": "#718096",
+            "strokeWidth": 2.2,
+            "targetMarker": {
+              "d": "M 9 -4 0 0 9 4 z"
+            }
+          },
+          "wrapper": {
+            "strokeWidth": 16
+          }
+        },
+        "source": {
+          "id": "add_1",
+          "magnet": "hitArea",
+          "port": "out_0"
+        },
+        "target": {
+          "id": "co_6",
+          "magnet": "hitArea",
+          "port": "in_0"
+        },
+        "z": -1,
+        "router": {
+          "name": "manhattan",
+          "args": {
+            "padding": 20
+          }
+        },
+        "connector": {
+          "name": "rounded",
+          "args": {
+            "radius": 7
+          }
+        },
+        "id": "336304a7-af6b-4bfe-845c-329e95b81830"
+      },
+      {
+        "type": "standard.Link",
+        "attrs": {
+          "line": {
+            "stroke": "#718096",
+            "strokeWidth": 2.2,
+            "targetMarker": {
+              "d": "M 9 -4 0 0 9 4 z"
+            }
+          },
+          "wrapper": {
+            "strokeWidth": 16
+          }
+        },
+        "source": {
+          "id": "ramp_4",
+          "magnet": "hitArea",
+          "port": "out_0"
+        },
+        "target": {
+          "id": "add_1",
+          "magnet": "hitArea",
+          "port": "in_3"
+        },
+        "z": -1,
+        "router": {
+          "name": "manhattan",
+          "args": {
+            "padding": 20
+          }
+        },
+        "connector": {
+          "name": "rounded",
+          "args": {
+            "radius": 7
+          }
+        },
+        "id": "82dbb8c7-f6a0-42c9-bee0-aa7a49ad9705"
+      },
+      {
+        "type": "standard.Link",
+        "attrs": {
+          "line": {
+            "stroke": "#718096",
+            "strokeWidth": 2.2,
+            "targetMarker": {
+              "d": "M 9 -4 0 0 9 4 z"
+            }
+          },
+          "wrapper": {
+            "strokeWidth": 16
+          }
+        },
+        "source": {
+          "id": "ai_8",
+          "magnet": "hitArea",
+          "port": "out_0"
+        },
+        "target": {
+          "id": "add_1",
+          "magnet": "hitArea",
+          "port": "in_1"
+        },
+        "z": -1,
+        "router": {
+          "name": "manhattan",
+          "args": {
+            "padding": 20
+          }
+        },
+        "connector": {
+          "name": "rounded",
+          "args": {
+            "radius": 7
+          }
+        },
+        "id": "26893614-ca04-49d9-b45e-c5fa9a5f95ff"
+      },
+      {
+        "type": "standard.Link",
+        "attrs": {
+          "line": {
+            "stroke": "#718096",
+            "strokeWidth": 2.2,
+            "targetMarker": {
+              "d": "M 9 -4 0 0 9 4 z"
+            }
+          },
+          "wrapper": {
+            "strokeWidth": 16
+          }
+        },
+        "source": {
+          "id": "ai_7",
+          "magnet": "hitArea",
+          "port": "out_0"
+        },
+        "target": {
+          "id": "add_1",
+          "magnet": "hitArea",
+          "port": "in_2"
+        },
+        "z": -1,
+        "router": {
+          "name": "manhattan",
+          "args": {
+            "padding": 20
+          }
+        },
+        "connector": {
+          "name": "rounded",
+          "args": {
+            "radius": 7
+          }
+        },
+        "id": "41dcd2db-2725-40e0-b89a-26c00089238f"
+      },
+      {
+        "type": "standard.Rectangle",
+        "attrs": {
+          "body": {
+            "strokeWidth": 1.5,
+            "stroke": "#3478D4",
+            "fill": "#E8F1FF",
+            "rx": 9,
+            "ry": 9
+          },
+          "label": {
+            "fontSize": 11,
+            "fill": "#1e293b",
+            "text": "ADD\nADD_001",
+            "fontFamily": "Segoe UI, sans-serif",
+            "fontWeight": 700,
+            "lineHeight": 18,
+            "pointerEvents": "none"
+          }
+        },
+        "position": {
+          "x": 350,
+          "y": 110
+        },
+        "size": {
+          "width": 150,
+          "height": 140
+        },
+        "angle": 0,
+        "id": "add_1",
+        "ports": {
+          "groups": {
+            "in": {
+              "position": "left",
+              "label": {
+                "position": {
+                  "name": "left",
+                  "args": {
+                    "x": 10,
+                    "y": 0
+                  }
+                }
+              },
+              "attrs": {
+                "hitArea": {
+                  "r": 14,
+                  "magnet": "passive",
+                  "fill": "transparent",
+                  "stroke": "none",
+                  "pointerEvents": "all"
+                },
+                "circle": {
+                  "r": 6,
+                  "fill": "#fff",
+                  "stroke": "#3478d4",
+                  "strokeWidth": 2,
+                  "pointerEvents": "none"
+                },
+                "text": {
+                  "fill": "#526276",
+                  "fontSize": 8,
+                  "textAnchor": "start",
+                  "pointerEvents": "none"
+                }
+              },
+              "markup": [
+                {
+                  "tagName": "circle",
+                  "selector": "hitArea"
+                },
+                {
+                  "tagName": "circle",
+                  "selector": "circle"
+                },
+                {
+                  "tagName": "title",
+                  "selector": "portTitle"
+                }
+              ]
+            },
+            "out": {
+              "position": "right",
+              "label": {
+                "position": {
+                  "name": "right",
+                  "args": {
+                    "x": -10,
+                    "y": 0
+                  }
+                }
+              },
+              "attrs": {
+                "hitArea": {
+                  "r": 14,
+                  "magnet": true,
+                  "fill": "transparent",
+                  "stroke": "none",
+                  "pointerEvents": "all"
+                },
+                "circle": {
+                  "r": 6,
+                  "fill": "#15966a",
+                  "stroke": "#127553",
+                  "strokeWidth": 2,
+                  "pointerEvents": "none"
+                },
+                "text": {
+                  "fill": "#526276",
+                  "fontSize": 8,
+                  "textAnchor": "end",
+                  "pointerEvents": "none"
+                }
+              },
+              "markup": [
+                {
+                  "tagName": "circle",
+                  "selector": "hitArea"
+                },
+                {
+                  "tagName": "circle",
+                  "selector": "circle"
+                },
+                {
+                  "tagName": "title",
+                  "selector": "portTitle"
+                }
+              ]
+            }
+          },
+          "items": [
+            {
+              "id": "in_0",
+              "group": "in",
+              "attrs": {
+                "text": {
+                  "text": "A"
+                },
+                "portTitle": {
+                  "text": "Input A"
+                }
+              }
+            },
+            {
+              "id": "in_1",
+              "group": "in",
+              "attrs": {
+                "text": {
+                  "text": "B"
+                },
+                "portTitle": {
+                  "text": "Input B"
+                }
+              }
+            },
+            {
+              "id": "out_0",
+              "group": "out",
+              "attrs": {
+                "text": {
+                  "text": "OUT"
+                },
+                "portTitle": {
+                  "text": "Output OUT - drag to connect"
+                }
+              }
+            },
+            {
+              "id": "in_2",
+              "group": "in",
+              "attrs": {
+                "text": {
+                  "text": "C"
+                },
+                "portTitle": {
+                  "text": "Input C"
+                }
+              }
+            },
+            {
+              "id": "in_3",
+              "group": "in",
+              "attrs": {
+                "text": {
+                  "text": "D"
+                },
+                "portTitle": {
+                  "text": "Input D"
+                }
+              }
+            }
+          ]
+        },
+        "cfc": {
+          "name": "ADD_001",
+          "type": "ADD",
+          "dataType": "REAL",
+          "outputDecimalPlaces": 2,
+          "minInputs": 2,
+          "maxInputs": null,
+          "currentInputCount": 4
+        },
+        "z": 1
+      },
+      {
+        "type": "standard.Rectangle",
+        "attrs": {
+          "body": {
+            "strokeWidth": 1.5,
+            "stroke": "#8054C7",
+            "fill": "#F3ECFF",
+            "rx": 9,
+            "ry": 9
+          },
+          "label": {
+            "textVerticalAnchor": "top",
+            "y": 12,
+            "fontSize": 11,
+            "fill": "#1e293b",
+            "text": "RAMP\nRAMP_004",
+            "fontFamily": "Segoe UI, sans-serif",
+            "fontWeight": 700,
+            "lineHeight": 14,
+            "pointerEvents": "none",
+            "textWrap": {
+              "width": -24,
+              "height": 32,
+              "ellipsis": true
+            }
+          },
+          "value": {
+            "text": "Unavailable",
+            "x": "calc(w / 2)",
+            "y": "calc(0.68 * h)",
+            "textAnchor": "middle",
+            "dominantBaseline": "central",
+            "fontFamily": "Segoe UI, sans-serif",
+            "fontSize": 28,
+            "fontWeight": 800,
+            "fill": "#127553",
+            "pointerEvents": "none"
+          }
+        },
+        "position": {
+          "x": 30,
+          "y": 300
+        },
+        "size": {
+          "width": 150,
+          "height": 100
+        },
+        "angle": 0,
+        "id": "ramp_4",
+        "ports": {
+          "groups": {
+            "in": {
+              "position": "left",
+              "label": {
+                "position": {
+                  "name": "left",
+                  "args": {
+                    "x": 10,
+                    "y": 0
+                  }
+                }
+              },
+              "attrs": {
+                "hitArea": {
+                  "r": 14,
+                  "magnet": "passive",
+                  "fill": "transparent",
+                  "stroke": "none",
+                  "pointerEvents": "all"
+                },
+                "circle": {
+                  "r": 6,
+                  "fill": "#fff",
+                  "stroke": "#3478d4",
+                  "strokeWidth": 2,
+                  "pointerEvents": "none"
+                },
+                "text": {
+                  "fill": "#526276",
+                  "fontSize": 8,
+                  "textAnchor": "start",
+                  "pointerEvents": "none"
+                }
+              },
+              "markup": [
+                {
+                  "tagName": "circle",
+                  "selector": "hitArea"
+                },
+                {
+                  "tagName": "circle",
+                  "selector": "circle"
+                },
+                {
+                  "tagName": "title",
+                  "selector": "portTitle"
+                }
+              ]
+            },
+            "out": {
+              "position": "right",
+              "label": {
+                "position": {
+                  "name": "right",
+                  "args": {
+                    "x": -10,
+                    "y": 0
+                  }
+                }
+              },
+              "attrs": {
+                "hitArea": {
+                  "r": 14,
+                  "magnet": true,
+                  "fill": "transparent",
+                  "stroke": "none",
+                  "pointerEvents": "all"
+                },
+                "circle": {
+                  "r": 6,
+                  "fill": "#15966a",
+                  "stroke": "#127553",
+                  "strokeWidth": 2,
+                  "pointerEvents": "none"
+                },
+                "text": {
+                  "fill": "#526276",
+                  "fontSize": 8,
+                  "textAnchor": "end",
+                  "pointerEvents": "none"
+                }
+              },
+              "markup": [
+                {
+                  "tagName": "circle",
+                  "selector": "hitArea"
+                },
+                {
+                  "tagName": "circle",
+                  "selector": "circle"
+                },
+                {
+                  "tagName": "title",
+                  "selector": "portTitle"
+                }
+              ]
+            }
+          },
+          "items": [
+            {
+              "id": "out_0",
+              "group": "out",
+              "attrs": {
+                "text": {
+                  "text": "VALUE"
+                },
+                "portTitle": {
+                  "text": "Output VALUE - drag to connect"
+                }
+              }
+            }
+          ]
+        },
+        "markup": [
+          {
+            "tagName": "rect",
+            "selector": "body"
+          },
+          {
+            "tagName": "text",
+            "selector": "label"
+          },
+          {
+            "tagName": "text",
+            "selector": "value"
+          },
+          {
+            "tagName": "title",
+            "selector": "valueTitle"
+          }
+        ],
+        "cfc": {
+          "name": "RAMP_004",
+          "type": "RAMP",
+          "dataType": "REAL",
+          "outputDecimalPlaces": 2
+        },
+        "z": 2
+      },
+      {
+        "type": "standard.Rectangle",
+        "attrs": {
+          "body": {
+            "strokeWidth": 1.5,
+            "stroke": "#8054C7",
+            "fill": "#F3ECFF",
+            "rx": 9,
+            "ry": 9
+          },
+          "label": {
+            "textVerticalAnchor": "top",
+            "y": 12,
+            "fontSize": 11,
+            "fill": "#1e293b",
+            "text": "RAMP\nRAMP_005",
+            "fontFamily": "Segoe UI, sans-serif",
+            "fontWeight": 700,
+            "lineHeight": 14,
+            "pointerEvents": "none",
+            "textWrap": {
+              "width": -24,
+              "height": 32,
+              "ellipsis": true
+            }
+          },
+          "value": {
+            "text": "Unavailable",
+            "x": "calc(w / 2)",
+            "y": "calc(0.68 * h)",
+            "textAnchor": "middle",
+            "dominantBaseline": "central",
+            "fontFamily": "Segoe UI, sans-serif",
+            "fontSize": 28,
+            "fontWeight": 800,
+            "fill": "#127553",
+            "pointerEvents": "none"
+          }
+        },
+        "position": {
+          "x": 30,
+          "y": -30
+        },
+        "size": {
+          "width": 150,
+          "height": 100
+        },
+        "angle": 0,
+        "id": "ramp_5",
+        "ports": {
+          "groups": {
+            "in": {
+              "position": "left",
+              "label": {
+                "position": {
+                  "name": "left",
+                  "args": {
+                    "x": 10,
+                    "y": 0
+                  }
+                }
+              },
+              "attrs": {
+                "hitArea": {
+                  "r": 14,
+                  "magnet": "passive",
+                  "fill": "transparent",
+                  "stroke": "none",
+                  "pointerEvents": "all"
+                },
+                "circle": {
+                  "r": 6,
+                  "fill": "#fff",
+                  "stroke": "#3478d4",
+                  "strokeWidth": 2,
+                  "pointerEvents": "none"
+                },
+                "text": {
+                  "fill": "#526276",
+                  "fontSize": 8,
+                  "textAnchor": "start",
+                  "pointerEvents": "none"
+                }
+              },
+              "markup": [
+                {
+                  "tagName": "circle",
+                  "selector": "hitArea"
+                },
+                {
+                  "tagName": "circle",
+                  "selector": "circle"
+                },
+                {
+                  "tagName": "title",
+                  "selector": "portTitle"
+                }
+              ]
+            },
+            "out": {
+              "position": "right",
+              "label": {
+                "position": {
+                  "name": "right",
+                  "args": {
+                    "x": -10,
+                    "y": 0
+                  }
+                }
+              },
+              "attrs": {
+                "hitArea": {
+                  "r": 14,
+                  "magnet": true,
+                  "fill": "transparent",
+                  "stroke": "none",
+                  "pointerEvents": "all"
+                },
+                "circle": {
+                  "r": 6,
+                  "fill": "#15966a",
+                  "stroke": "#127553",
+                  "strokeWidth": 2,
+                  "pointerEvents": "none"
+                },
+                "text": {
+                  "fill": "#526276",
+                  "fontSize": 8,
+                  "textAnchor": "end",
+                  "pointerEvents": "none"
+                }
+              },
+              "markup": [
+                {
+                  "tagName": "circle",
+                  "selector": "hitArea"
+                },
+                {
+                  "tagName": "circle",
+                  "selector": "circle"
+                },
+                {
+                  "tagName": "title",
+                  "selector": "portTitle"
+                }
+              ]
+            }
+          },
+          "items": [
+            {
+              "id": "out_0",
+              "group": "out",
+              "attrs": {
+                "text": {
+                  "text": "VALUE"
+                },
+                "portTitle": {
+                  "text": "Output VALUE - drag to connect"
+                }
+              }
+            }
+          ]
+        },
+        "markup": [
+          {
+            "tagName": "rect",
+            "selector": "body"
+          },
+          {
+            "tagName": "text",
+            "selector": "label"
+          },
+          {
+            "tagName": "text",
+            "selector": "value"
+          },
+          {
+            "tagName": "title",
+            "selector": "valueTitle"
+          }
+        ],
+        "cfc": {
+          "name": "RAMP_005",
+          "type": "RAMP",
+          "dataType": "REAL",
+          "outputDecimalPlaces": 2
+        },
+        "z": 3
+      },
+      {
+        "type": "standard.Rectangle",
+        "attrs": {
+          "body": {
+            "strokeWidth": 1.5,
+            "stroke": "#15966A",
+            "fill": "#E8F8F1",
+            "rx": 9,
+            "ry": 9
+          },
+          "label": {
+            "textVerticalAnchor": "top",
+            "y": 12,
+            "fontSize": 11,
+            "fill": "#1e293b",
+            "text": "CO\nCO_006",
+            "fontFamily": "Segoe UI, sans-serif",
+            "fontWeight": 700,
+            "lineHeight": 14,
+            "pointerEvents": "none",
+            "textWrap": {
+              "width": -24,
+              "height": 32,
+              "ellipsis": true
+            }
+          },
+          "value": {
+            "text": "Unavailable",
+            "x": "calc(w / 2)",
+            "y": "calc(0.68 * h)",
+            "textAnchor": "middle",
+            "dominantBaseline": "central",
+            "fontFamily": "Segoe UI, sans-serif",
+            "fontSize": 28,
+            "fontWeight": 800,
+            "fill": "#127553",
+            "pointerEvents": "none"
+          }
+        },
+        "position": {
+          "x": 590,
+          "y": 100
+        },
+        "size": {
+          "width": 231,
+          "height": 123
+        },
+        "angle": 0,
+        "id": "co_6",
+        "ports": {
+          "groups": {
+            "in": {
+              "position": "left",
+              "label": {
+                "position": {
+                  "name": "left",
+                  "args": {
+                    "x": 10,
+                    "y": 0
+                  }
+                }
+              },
+              "attrs": {
+                "hitArea": {
+                  "r": 14,
+                  "magnet": "passive",
+                  "fill": "transparent",
+                  "stroke": "none",
+                  "pointerEvents": "all"
+                },
+                "circle": {
+                  "r": 6,
+                  "fill": "#fff",
+                  "stroke": "#3478d4",
+                  "strokeWidth": 2,
+                  "pointerEvents": "none"
+                },
+                "text": {
+                  "fill": "#526276",
+                  "fontSize": 8,
+                  "textAnchor": "start",
+                  "pointerEvents": "none"
+                }
+              },
+              "markup": [
+                {
+                  "tagName": "circle",
+                  "selector": "hitArea"
+                },
+                {
+                  "tagName": "circle",
+                  "selector": "circle"
+                },
+                {
+                  "tagName": "title",
+                  "selector": "portTitle"
+                }
+              ]
+            },
+            "out": {
+              "position": "right",
+              "label": {
+                "position": {
+                  "name": "right",
+                  "args": {
+                    "x": -10,
+                    "y": 0
+                  }
+                }
+              },
+              "attrs": {
+                "hitArea": {
+                  "r": 14,
+                  "magnet": true,
+                  "fill": "transparent",
+                  "stroke": "none",
+                  "pointerEvents": "all"
+                },
+                "circle": {
+                  "r": 6,
+                  "fill": "#15966a",
+                  "stroke": "#127553",
+                  "strokeWidth": 2,
+                  "pointerEvents": "none"
+                },
+                "text": {
+                  "fill": "#526276",
+                  "fontSize": 8,
+                  "textAnchor": "end",
+                  "pointerEvents": "none"
+                }
+              },
+              "markup": [
+                {
+                  "tagName": "circle",
+                  "selector": "hitArea"
+                },
+                {
+                  "tagName": "circle",
+                  "selector": "circle"
+                },
+                {
+                  "tagName": "title",
+                  "selector": "portTitle"
+                }
+              ]
+            }
+          },
+          "items": [
+            {
+              "id": "in_0",
+              "group": "in",
+              "attrs": {
+                "text": {
+                  "text": "VALUE"
+                },
+                "portTitle": {
+                  "text": "Input VALUE"
+                }
+              }
+            }
+          ]
+        },
+        "markup": [
+          {
+            "tagName": "rect",
+            "selector": "body"
+          },
+          {
+            "tagName": "text",
+            "selector": "label"
+          },
+          {
+            "tagName": "text",
+            "selector": "value"
+          },
+          {
+            "tagName": "title",
+            "selector": "valueTitle"
+          }
+        ],
+        "cfc": {
+          "name": "CO_006",
+          "type": "CO",
+          "dataType": "REAL",
+          "outputDecimalPlaces": 2
+        },
+        "z": 4
+      },
+      {
+        "type": "standard.Rectangle",
+        "attrs": {
+          "body": {
+            "strokeWidth": 1.5,
+            "stroke": "#8054C7",
+            "fill": "#F3ECFF",
+            "rx": 9,
+            "ry": 9
+          },
+          "label": {
+            "fontSize": 11,
+            "fill": "#1e293b",
+            "text": "AI\nAI_007",
+            "fontFamily": "Segoe UI, sans-serif",
+            "fontWeight": 700,
+            "lineHeight": 18,
+            "pointerEvents": "none"
+          }
+        },
+        "position": {
+          "x": 30,
+          "y": 190
+        },
+        "size": {
+          "width": 151,
+          "height": 100
+        },
+        "angle": 0,
+        "id": "ai_7",
+        "ports": {
+          "groups": {
+            "in": {
+              "position": "left",
+              "label": {
+                "position": {
+                  "name": "left",
+                  "args": {
+                    "x": 10,
+                    "y": 0
+                  }
+                }
+              },
+              "attrs": {
+                "hitArea": {
+                  "r": 14,
+                  "magnet": "passive",
+                  "fill": "transparent",
+                  "stroke": "none",
+                  "pointerEvents": "all"
+                },
+                "circle": {
+                  "r": 6,
+                  "fill": "#fff",
+                  "stroke": "#3478d4",
+                  "strokeWidth": 2,
+                  "pointerEvents": "none"
+                },
+                "text": {
+                  "fill": "#526276",
+                  "fontSize": 8,
+                  "textAnchor": "start",
+                  "pointerEvents": "none"
+                }
+              },
+              "markup": [
+                {
+                  "tagName": "circle",
+                  "selector": "hitArea"
+                },
+                {
+                  "tagName": "circle",
+                  "selector": "circle"
+                },
+                {
+                  "tagName": "title",
+                  "selector": "portTitle"
+                }
+              ]
+            },
+            "out": {
+              "position": "right",
+              "label": {
+                "position": {
+                  "name": "right",
+                  "args": {
+                    "x": -10,
+                    "y": 0
+                  }
+                }
+              },
+              "attrs": {
+                "hitArea": {
+                  "r": 14,
+                  "magnet": true,
+                  "fill": "transparent",
+                  "stroke": "none",
+                  "pointerEvents": "all"
+                },
+                "circle": {
+                  "r": 6,
+                  "fill": "#15966a",
+                  "stroke": "#127553",
+                  "strokeWidth": 2,
+                  "pointerEvents": "none"
+                },
+                "text": {
+                  "fill": "#526276",
+                  "fontSize": 8,
+                  "textAnchor": "end",
+                  "pointerEvents": "none"
+                }
+              },
+              "markup": [
+                {
+                  "tagName": "circle",
+                  "selector": "hitArea"
+                },
+                {
+                  "tagName": "circle",
+                  "selector": "circle"
+                },
+                {
+                  "tagName": "title",
+                  "selector": "portTitle"
+                }
+              ]
+            }
+          },
+          "items": [
+            {
+              "id": "out_0",
+              "group": "out",
+              "attrs": {
+                "text": {
+                  "text": "VALUE"
+                },
+                "portTitle": {
+                  "text": "Output VALUE - drag to connect"
+                }
+              }
+            }
+          ]
+        },
+        "cfc": {
+          "name": "AI_007",
+          "type": "AI",
+          "dataType": "REAL",
+          "outputDecimalPlaces": 2,
+          "sourceValue": 10
+        },
+        "z": 5
+      },
+      {
+        "type": "standard.Rectangle",
+        "attrs": {
+          "body": {
+            "strokeWidth": 1.5,
+            "stroke": "#8054C7",
+            "fill": "#F3ECFF",
+            "rx": 9,
+            "ry": 9
+          },
+          "label": {
+            "fontSize": 11,
+            "fill": "#1e293b",
+            "text": "AI\nAI_008",
+            "fontFamily": "Segoe UI, sans-serif",
+            "fontWeight": 700,
+            "lineHeight": 18,
+            "pointerEvents": "none"
+          }
+        },
+        "position": {
+          "x": 30,
+          "y": 80
+        },
+        "size": {
+          "width": 151,
+          "height": 100
+        },
+        "angle": 0,
+        "id": "ai_8",
+        "ports": {
+          "groups": {
+            "in": {
+              "position": "left",
+              "label": {
+                "position": {
+                  "name": "left",
+                  "args": {
+                    "x": 10,
+                    "y": 0
+                  }
+                }
+              },
+              "attrs": {
+                "hitArea": {
+                  "r": 14,
+                  "magnet": "passive",
+                  "fill": "transparent",
+                  "stroke": "none",
+                  "pointerEvents": "all"
+                },
+                "circle": {
+                  "r": 6,
+                  "fill": "#fff",
+                  "stroke": "#3478d4",
+                  "strokeWidth": 2,
+                  "pointerEvents": "none"
+                },
+                "text": {
+                  "fill": "#526276",
+                  "fontSize": 8,
+                  "textAnchor": "start",
+                  "pointerEvents": "none"
+                }
+              },
+              "markup": [
+                {
+                  "tagName": "circle",
+                  "selector": "hitArea"
+                },
+                {
+                  "tagName": "circle",
+                  "selector": "circle"
+                },
+                {
+                  "tagName": "title",
+                  "selector": "portTitle"
+                }
+              ]
+            },
+            "out": {
+              "position": "right",
+              "label": {
+                "position": {
+                  "name": "right",
+                  "args": {
+                    "x": -10,
+                    "y": 0
+                  }
+                }
+              },
+              "attrs": {
+                "hitArea": {
+                  "r": 14,
+                  "magnet": true,
+                  "fill": "transparent",
+                  "stroke": "none",
+                  "pointerEvents": "all"
+                },
+                "circle": {
+                  "r": 6,
+                  "fill": "#15966a",
+                  "stroke": "#127553",
+                  "strokeWidth": 2,
+                  "pointerEvents": "none"
+                },
+                "text": {
+                  "fill": "#526276",
+                  "fontSize": 8,
+                  "textAnchor": "end",
+                  "pointerEvents": "none"
+                }
+              },
+              "markup": [
+                {
+                  "tagName": "circle",
+                  "selector": "hitArea"
+                },
+                {
+                  "tagName": "circle",
+                  "selector": "circle"
+                },
+                {
+                  "tagName": "title",
+                  "selector": "portTitle"
+                }
+              ]
+            }
+          },
+          "items": [
+            {
+              "id": "out_0",
+              "group": "out",
+              "attrs": {
+                "text": {
+                  "text": "VALUE"
+                },
+                "portTitle": {
+                  "text": "Output VALUE - drag to connect"
+                }
+              }
+            }
+          ]
+        },
+        "cfc": {
+          "name": "AI_008",
+          "type": "AI",
+          "dataType": "REAL",
+          "outputDecimalPlaces": 2,
+          "sourceValue": 10
+        },
+        "z": 6
+      }
+    ]
+  }
+}
